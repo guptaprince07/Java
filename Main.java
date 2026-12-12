@@ -2267,4 +2267,15 @@ import java.util.*;
 //         t1.start();
 //     }
 // }
-
+class Main {
+    public int secondLargest(ArrayList<Integer> list) {
+        Collections.sort(list);
+        LinkedHashSet<Integer>res1=new LinkedHashSet<>(list);
+        List<Integer>res=new ArrayList<>(res1);
+        int n=res.size();
+        if(n>1){
+        return res.get(n-2);
+        }
+        return -1;
+    }
+}
